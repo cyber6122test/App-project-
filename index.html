@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profil kyy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="toast" role="alert" hidden></div>
+<main>
+  <header class="hero">
+    <div id="salam"></div>
+    <div class="foto">K<img src="foto.jpg" alt="" onerror="this.remove()"></div>
+    <h1>kyy</h1>
+    <div>Admin dan pembuat aplikasi</div>
+    <span class="pill" id="status"></span>
+  </header>
+
+  <div class="card"><b id="jumlah"></b> aplikasi dibuat<br><small id="jam"></small></div>
+
+  <h2>Aplikasi saya</h2>
+  <input id="cari" type="search" placeholder="Cari aplikasi">
+  <div id="daftar"></div>
+
+  <details class="card" id="admin">
+    <summary>Login admin</summary>
+    <div id="login">
+      <input id="usn" placeholder="Username">
+      <input id="pw" type="password" placeholder="Password">
+      <button class="btn" id="masuk">Masuk</button>
+    </div>
+    <button class="btn" id="ganti" hidden></button>
+    <button class="btn" id="keluar" hidden>Keluar</button>
+  </details>
+</main>
+<nav>
+  <button onclick="scrollTo({top:0,behavior:'smooth'})">Beranda</button>
+  <button id="tema">Tema</button>
+  <button id="bagikan">Bagikan</button>
+</nav>
+<script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/13.4.0/firebase-firestore-compat.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
